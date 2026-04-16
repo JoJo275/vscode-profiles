@@ -1,0 +1,93 @@
+{
+  // ═══════════════════════════════════════════════════════════════
+  //  Full-Stack Web Dev — Extension List
+  //
+  //  Install all at once (PowerShell):
+  //    Get-Content extensions.json |
+  //      Select-String '"([a-zA-Z0-9-]+\.[a-zA-Z0-9._-]+)"' |
+  //      ForEach-Object { $_.Matches.Groups[1].Value } |
+  //      ForEach-Object { code --install-extension $_ }
+  //
+  //  Or use the helper one-liner at the bottom of this file.
+  // ═══════════════════════════════════════════════════════════════
+  "recommendations": [
+    // ── Theme & Appearance ──────────────────────────────────
+    "robbowen.synthwave-vscode", // SynthWave '84 — neon purple cyberpunk theme
+    "pkief.material-icon-theme", // Material Icon Theme — rich file/folder icons
+    "miguelsolorio.fluent-icons", // Fluent Product Icons — polished UI icons
+
+    // ── Fonts & Visuals ─────────────────────────────────────
+    "oderwat.indent-rainbow", // Indent Rainbow — colorized indentation
+    "sirtori.indenticator", // Indenticator — highlight active indent guide
+    "aaron-bond.better-comments", // Better Comments — TODO/FIXME/HACK highlighting
+    "naumovs.color-highlight", // Color Highlight — inline colour swatches
+    "kamikillerto.vscode-colorize", // Colorize — visualize CSS colours in all files
+    "usernamehw.errorlens", // Error Lens — inline error/warning display
+
+    // ── Core Formatters & Linters ───────────────────────────
+    "esbenp.prettier-vscode", // Prettier — JS/TS/HTML/CSS/JSON/YAML formatter
+    "dbaeumer.vscode-eslint", // ESLint — JS/TS linting
+    "stylelint.vscode-stylelint", // Stylelint — CSS/SCSS linting
+
+    // ── JavaScript / TypeScript ─────────────────────────────
+    "dsznajder.es7-react-js-snippets", // ES7+ React/Redux/React-Native snippets
+    "christian-kohler.path-intellisense", // Path Intellisense — autocomplete file paths
+    "christian-kohler.npm-intellisense", // npm Intellisense — autocomplete npm imports
+    "wix.vscode-import-cost", // Import Cost — show package sizes inline
+    "wayou.vscode-todo-highlight", // TODO Highlight — highlight TODO/FIXME in code
+
+    // ── HTML / CSS ──────────────────────────────────────────
+    "formulahendry.auto-close-tag", // Auto Close Tag — auto-close HTML tags
+    "formulahendry.auto-rename-tag", // Auto Rename Tag — rename paired HTML tags
+    "bradlc.vscode-tailwindcss", // Tailwind CSS IntelliSense
+    "ecmel.vscode-html-css", // HTML CSS Support — class/id completion from CSS
+
+    // ── API & REST ──────────────────────────────────────────
+    "humao.rest-client", // REST Client — send HTTP requests from .http files
+
+    // ── Database & SQL ──────────────────────────────────────────
+    "mtxr.sqltools", // SQLTools — database management
+    "mtxr.sqltools-driver-sqlite", // SQLTools SQLite driver
+    "inferrinizzard.prettier-sql-vscode", // Prettier SQL — format SQL files
+
+    // ── Docker ──────────────────────────────────────────────
+    "ms-azuretools.vscode-docker", // Docker — Dockerfile/Compose support
+
+    // ── Dotenv ──────────────────────────────────────────────
+    "mikestead.dotenv", // DotENV — .env file syntax highlighting
+
+    // ── Live Preview ────────────────────────────────────────
+    "ms-vscode.live-server", // Live Preview — built-in dev server + browser
+    "ritwickdey.liveserver", // Live Server — launch local dev server with reload		"yandeu.five-server",                // Five Server — enhanced live reload (PHP, .ejs, proxy)
+    // ── Markdown ────────────────────────────────────────────
+    "yzhang.markdown-all-in-one", // Markdown All in One — shortcuts, TOC, preview
+    "shd101wyy.markdown-preview-enhanced", // Markdown Preview Enhanced		"DavidAnson.vscode-markdownlint",     // markdownlint — lint Markdown files for consistency
+    "bierner.markdown-mermaid", // Markdown Mermaid — render Mermaid diagrams in preview
+    "kyuukab.markclick-md", // MarkClick.md — click checkboxes in the editor
+    // ── Python ──────────────────────────────────────────────
+    "ms-python.python", // Python — core language support
+    "ms-python.vscode-pylance", // Pylance — fast Python language server
+    "charliermarsh.ruff", // Ruff — fast Python linter & formatter		"ms-python.mypy-type-checker",       // Mypy Type Checker — static type analysis
+    "ms-python.vscode-python-envs", // Python Environments — venv/conda picker
+    // ── Git ─────────────────────────────────────────────────
+    "eamodio.gitlens", // GitLens — supercharged Git history & blame
+    "mhutchie.git-graph", // Git Graph — visual branch/merge graph
+
+    // ── Copilot ─────────────────────────────────────────────
+    "github.copilot", // GitHub Copilot — AI code completion
+    "github.copilot-chat", // GitHub Copilot Chat — AI assistant
+    // ── Config File Support ─────────────────────────────────────
+    "tamasfe.even-better-toml", // Even Better TOML — syntax/validation for pyproject.toml etc.
+    "redhat.vscode-yaml", // YAML — schema validation, autocomplete, hover
+    "mechatroner.rainbow-csv", // Rainbow CSV — colour-coded columns in CSV/TSV
+
+    // ── CI/CD & Task Runners ────────────────────────────────────
+    "GitHub.vscode-github-actions", // GitHub Actions — workflow syntax, autocomplete
+    "task.vscode-task", // Task — Taskfile.yml runner with sidebar
+    // ── Utilities ───────────────────────────────────────────
+    "streetsidesoftware.code-spell-checker", // Code Spell Checker
+    "editorconfig.editorconfig", // EditorConfig — shared editor settings
+    "gruntfuggly.todo-tree", // Todo Tree — sidebar view of all TODOs
+    "meganrogge.template-string-converter" // Template String Converter — auto-convert to backticks
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Web Dev - Full Stack",
+  "slug": "full-stack",
+  "description": "Balanced full-stack web profile with Prettier, ESLint, Tailwind, and Python support.",
+  "tags": ["web", "full-stack", "balanced"],
+  "theme": "neon-cyberpunk"
+}

@@ -1,0 +1,10 @@
+{
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "off",
+  "editor.fontSize": 16,
+  "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', monospace",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "zenMode.centerLayout": true
+}

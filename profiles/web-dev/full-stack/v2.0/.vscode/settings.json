@@ -1,0 +1,606 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.startupEditor": "none",
+  "workbench.sideBar.location": "left",
+  "workbench.tree.indent": 16,
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.list.smoothScrolling": true,
+
+  // ── Neon Purple Custom Color Overrides ──────────────────────
+  // These complement SynthWave '84 with extra purple/magenta accents.
+  "workbench.colorCustomizations": {
+    // Activity bar — deep purple base with neon icon highlights
+    "activityBar.background": "#1a0a2e",
+    "activityBar.foreground": "#df80ff",
+    "activityBar.activeBorder": "#ff00ff",
+    "activityBarBadge.background": "#ff00ff",
+    "activityBarBadge.foreground": "#ffffff",
+    // Sidebar — dark purple-tinted
+    "sideBar.background": "#160926",
+    "sideBar.foreground": "#c5a3ff",
+    "sideBarTitle.foreground": "#e040fb",
+    "sideBarSectionHeader.background": "#1f0f38",
+    // Status bar — neon magenta gradient feel
+    "statusBar.background": "#6200ea",
+    "statusBar.foreground": "#f3e5f5",
+    "statusBar.debuggingBackground": "#ff00ff",
+    "statusBar.noFolderBackground": "#311b92",
+    // Title bar — dark to match the vibe
+    "titleBar.activeBackground": "#120822",
+    "titleBar.activeForeground": "#ce93d8",
+    // Tabs — active tab pops with neon purple
+    "tab.activeBackground": "#1e0a35",
+    "tab.activeBorderTop": "#e040fb",
+    "tab.activeForeground": "#f3e5f5",
+    "tab.inactiveBackground": "#0d0618",
+    "tab.inactiveForeground": "#7c4dff80",
+    "tab.hoverBackground": "#2a1045",
+    // Editor — subtle purple tint on the background
+    "editor.background": "#0f0820",
+    "editor.lineHighlightBackground": "#1a0e3020",
+    "editor.selectionBackground": "#7c4dff40",
+    "editor.selectionHighlightBackground": "#e040fb25",
+    "editorCursor.foreground": "#ff00ff",
+    // Terminal — neon cursor
+    "terminal.foreground": "#d1c4e9",
+    "terminalCursor.foreground": "#ff00ff",
+    "terminal.ansiMagenta": "#e040fb",
+    "terminal.ansiBrightMagenta": "#ff80ff",
+    // Scrollbar
+    "scrollbarSlider.background": "#7c4dff30",
+    "scrollbarSlider.hoverBackground": "#7c4dff60",
+    "scrollbarSlider.activeBackground": "#e040fb80",
+    // Editor widgets
+    "editorWidget.background": "#160926",
+    "editorSuggestWidget.selectedBackground": "#7c4dff40",
+    "peekView.border": "#e040fb",
+    "peekViewTitle.background": "#1a0a2e",
+    // Lists (autocomplete, file explorer hover)
+    "list.activeSelectionBackground": "#7c4dff40",
+    "list.hoverBackground": "#1f0f3880",
+    "list.focusHighlightForeground": "#ff80ff",
+    // Input boxes (search, command palette)
+    "input.background": "#160926",
+    "input.border": "#7c4dff60",
+    "inputOption.activeBorder": "#e040fb",
+    "focusBorder": "#e040fb80",
+    // Badge (file count, etc.)
+    "badge.background": "#e040fb",
+    "badge.foreground": "#ffffff",
+    // Git decorations — override default orange/green indicators
+    "gitDecoration.modifiedResourceForeground": "#e040fb",
+    "gitDecoration.stageModifiedResourceForeground": "#df80ff",
+    "gitDecoration.untrackedResourceForeground": "#7c4dff",
+    "gitDecoration.addedResourceForeground": "#7c4dff",
+    "gitDecoration.deletedResourceForeground": "#ff80ff80",
+    "gitDecoration.conflictingResourceForeground": "#ff1744",
+    "gitDecoration.ignoredResourceForeground": "#7c4dff40",
+    "gitDecoration.renamedResourceForeground": "#ce93d8",
+    "gitDecoration.stageDeletedResourceForeground": "#ff80ff80",
+    // Notifications
+    "notificationCenterHeader.background": "#1a0a2e",
+    "notifications.background": "#160926",
+    // Panel (terminal area, output, etc.)
+    "panel.border": "#7c4dff40",
+    "panelTitle.activeBorder": "#e040fb",
+    "panelTitle.activeForeground": "#e040fb"
+  },
+
+  // ── Font ────────────────────────────────────────────────────
+  // "Victor Mono" has beautiful cursive italics that pair perfectly
+  // with SynthWave '84's neon glow on italic keywords (async, const,
+  // return, this, etc.). Install from: https://rubjo.github.io/victor-mono/
+  // Fallbacks: JetBrains Mono, Fira Code, Cascadia Code.
+  "editor.fontFamily": "'Victor Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.7,
+  "editor.fontWeight": "300",
+
+  // ── Editor ──────────────────────────────────────────────────
+  // Prettier as the global fallback formatter. Per-language overrides
+  // below (Python → Ruff, etc.) take priority.
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.cursorBlinking": "expand",
+  "editor.cursorStyle": "line-thin",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.guides.indentation": true,
+  "editor.linkedEditing": true,
+  "editor.renderWhitespace": "boundary",
+  "editor.stickyScroll.enabled": true,
+  "editor.minimap.enabled": true,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.maxColumn": 80,
+  "editor.minimap.showSlider": "always",
+  "editor.inlineSuggest.enabled": true,
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.wordWrap": "off",
+  "editor.rulers": [80, 120],
+  "editor.mouseWheelZoom": true,
+  "editor.tabSize": 2,
+  "editor.detectIndentation": true,
+  "editor.unicodeHighlight.ambiguousCharacters": true,
+  "editor.scrollbar.scrollByPage": false,
+  "editor.matchBrackets": "always",
+  "editor.occurrencesHighlight": "multiFile",
+
+  // ── Emmet (built-in — supercharges HTML/CSS authoring) ──────
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.showSuggestionsAsSnippets": true,
+
+  // ── Files ───────────────────────────────────────────────────
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.egg-info": true,
+    "**/.mypy_cache": true,
+    "**/.ruff_cache": true,
+    "**/site": true,
+    "**/.next": false,
+    "**/dist": false
+  },
+  "files.associations": {
+    "*.css": "css",
+    "*.env.*": "dotenv",
+    ".env": "dotenv",
+    "*.mdx": "mdx"
+  },
+  "files.watcherExclude": {
+    "**/__pycache__/**": true,
+    "**/.mypy_cache/**": true,
+    "**/.ruff_cache/**": true,
+    "**/node_modules/**": true,
+    "**/site/**": true,
+    "**/.venv/**": true,
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/.next/**": true,
+    "**/dist/**": true,
+    "**/build/**": true
+  },
+
+  // ── Terminal ─────────────────────────────────────────────────
+  "terminal.integrated.fontFamily": "'Victor Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.fontWeight": "300",
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.copyOnSelection": true,
+  "terminal.integrated.scrollback": 10000,
+  "terminal.integrated.gpuAcceleration": "auto",
+  "terminal.integrated.tabs.enabled": true,
+  "terminal.integrated.enablePersistentSessions": true,
+  "terminal.integrated.enableMultiLinePasteWarning": "auto",
+
+  // ── Mypy Type Checker ───────────────────────────────────────
+  // Runs mypy in the background via ms-python.mypy-type-checker.
+  // Complements Pylance's built-in checking with stricter PEP 484 analysis.
+  "mypy-type-checker.reportingScope": "file",
+  "mypy-type-checker.args": [],
+
+  // ── Python Environments ────────────────────────────────────
+  // ms-python.vscode-python-envs provides an enhanced venv/conda
+  // picker UI. No extra settings needed — it auto-discovers envs.
+
+  // ── Python (Pylance) ────────────────────────────────────────
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": false,
+  "python.analysis.inlayHints.pytestParameters": true,
+  "python.terminal.activateEnvironment": true,
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["tests"],
+
+  // ── Per-Language Formatters ──────────────────────────────────
+
+  // Python → Ruff (keeps 4-space indent via Ruff config)
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  // JavaScript / TypeScript → Prettier + ESLint auto-fix
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    }
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    }
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    }
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    }
+  },
+
+  // HTML / CSS / SCSS
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // JSON / JSONC / YAML
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // Markdown
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false,
+    "editor.wordWrap": "on"
+  },
+
+  // SQL → Prettier SQL formatter
+  "[sql]": {
+    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode",
+    "editor.formatOnSave": true
+  },
+
+  // TOML (pyproject.toml, Cargo.toml, etc.)
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml",
+    "editor.formatOnSave": true
+  },
+
+  // ── ESLint ──────────────────────────────────────────────────
+  "eslint.useFlatConfig": true,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+
+  // ── Tailwind CSS IntelliSense ───────────────────────────────
+  "tailwindCSS.emmetCompletions": true,
+
+  // ── CSS ─────────────────────────────────────────────────────
+  // Suppress unknown-at-rule warnings for Tailwind directives
+  // (@tailwind, @apply, @layer, etc.).
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+
+  // ── Error Lens ──────────────────────────────────────────────
+  "errorLens.enabledDiagnosticLevels": ["error", "warning"],
+  "errorLens.excludeBySource": ["cSpell"],
+  "errorLens.delay": 500,
+
+  // ── GitLens ─────────────────────────────────────────────────
+  "gitlens.currentLine.enabled": true,
+  "gitlens.codeLens.enabled": true,
+  "gitlens.hovers.currentLine.over": "line",
+  "gitlens.ai.model": "anthropic:claude-opus-4-6",
+  "gitlens.ai.vscode.model": "copilot:claude-opus-4.6",
+  "gitlens.views.commitDetails.files.layout": "tree",
+
+  // ── Markdownlint ────────────────────────────────────────────
+  // DavidAnson.vscode-markdownlint — enforces consistent Markdown style.
+  // Disable rules that conflict with Prettier or personal preference.
+  "markdownlint.config": {
+    "MD013": false,
+    "MD033": false,
+    "MD041": false
+  },
+
+  // ── Markdown Mermaid ──────────────────────────────────────────
+  // bierner.markdown-mermaid — no config needed. Automatically renders
+  // ```mermaid code blocks in the built-in Markdown preview.
+
+  // ── MarkClick.md ──────────────────────────────────────────────
+  // kyuukab.markclick-md — click checkboxes directly in the editor.
+  // Pairs with Markdown All in One (Alt+C) for keyboard toggling.
+
+  // ── Code Spell Checker ──────────────────────────────────────
+  "cSpell.diagnosticLevel": "Hint",
+
+  // ── Indenticator ────────────────────────────────────────────
+  // sirtori.indenticator — highlights the active indent level with
+  // a vertical line so you can see scope at a glance.
+  "indenticator.color.dark": "#e040fb60",
+  "indenticator.width": 1,
+  "indenticator.style": "solid",
+  "indenticator.inner.color.dark": "#7c4dff40",
+  "indenticator.inner.showHighlight": true,
+
+  // ── Indent Rainbow — neon purple palette ────────────────────
+  "indentRainbow.colors": [
+    "rgba(138, 43, 226, 0.12)",
+    "rgba(186, 85, 211, 0.12)",
+    "rgba(224, 64, 251, 0.12)",
+    "rgba(255, 0, 255, 0.12)",
+    "rgba(124, 77, 255, 0.12)",
+    "rgba(179, 136, 255, 0.12)",
+    "rgba(234, 128, 252, 0.12)"
+  ],
+  "indentRainbow.indicatorStyle": "classic",
+  "indentRainbow.colorOnWhiteSpaceOnly": true,
+
+  // ── Better Comments ─────────────────────────────────────────
+  "better-comments.highlightPlainText": true,
+
+  // ── Material Icon Theme ─────────────────────────────────────
+  "material-icon-theme.folders.theme": "specific",
+  "material-icon-theme.folders.color": "#e040fb",
+  "material-icon-theme.activeIconPack": "react",
+  "material-icon-theme.saturation": 1,
+
+  // ── TODO Highlight ──────────────────────────────────────────
+  "todohighlight.defaultStyle": {
+    "backgroundColor": "#7c4dff30",
+    "color": "#e040fb",
+    "isWholeLine": false
+  },
+
+  // ── Import Cost ─────────────────────────────────────────────
+  // Shows the size of imported JS/TS packages inline.
+  "importCost.smallPackageSize": 10,
+  "importCost.mediumPackageSize": 50,
+  "importCost.smallPackageColor": "#7c4dff",
+  "importCost.mediumPackageColor": "#e040fb",
+  "importCost.largePackageColor": "#ff1744",
+
+  // ── Colorize ────────────────────────────────────────────────
+  // kamikillerto.vscode-colorize — shows inline colour swatches for
+  // CSS, Sass, JS, TS, and more. Complements naumovs.color-highlight.
+  "colorize.languages": [
+    "css",
+    "scss",
+    "sass",
+    "less",
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "html",
+    "python",
+    "json"
+  ],
+  "colorize.colorized_colors": ["HEXA", "RGB", "HSL", "BROWSERS_COLORS"],
+
+  // ── Rainbow CSV ────────────────────────────────────────────────
+  // mechatroner.rainbow-csv — no config needed. Automatically
+  // colorizes CSV/TSV columns. Use "Rainbow CSV: Align" to align.
+
+  // ── Even Better TOML ──────────────────────────────────────────
+  // tamasfe.even-better-toml — auto-validates pyproject.toml,
+  // Cargo.toml, etc. against known schemas.
+  "evenBetterToml.formatter.alignEntries": false,
+  "evenBetterToml.formatter.compactArrays": true,
+
+  // ── YAML (Red Hat) ────────────────────────────────────────────
+  // redhat.vscode-yaml — schema validation, hover docs, autocomplete
+  // for GitHub Actions, Docker Compose, Kubernetes, etc.
+  "yaml.schemaStore.enable": true,
+  "yaml.format.enable": true,
+
+  // ── Prettier SQL ──────────────────────────────────────────────
+  // inferrinizzard.prettier-sql-vscode — formats SQL files with
+  // Prettier. Per-language override in [sql] above.
+  "Prettier-SQL.keywordCase": "upper",
+
+  // ── GitHub Actions ────────────────────────────────────────────
+  // GitHub.vscode-github-actions — syntax highlighting, autocomplete,
+  // and validation for .github/workflows/*.yml files.
+
+  // ── Task (Taskfile) ───────────────────────────────────────────
+  // task.vscode-task — sidebar panel for Taskfile.yml. Detects
+  // tasks automatically alongside the built-in task.autoDetect.
+
+  // ── Five Server ────────────────────────────────────────────────
+  // yandeu.five-server — drop-in Live Server replacement with
+  // PHP/EJS support, remote debugging, and proxy. Falls back to
+  // Live Server on simpler projects.
+  "fiveServer.browser": "default",
+
+  // ── SQLTools ────────────────────────────────────────────────
+  "sqltools.autoOpenSessionFiles": false,
+
+  // ── Workbench Tweaks ────────────────────────────────────────
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.autoReveal": true,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js, ${capture}.d.ts, ${capture}.test.ts, ${capture}.spec.ts",
+    "*.tsx": "${capture}.test.tsx, ${capture}.spec.tsx, ${capture}.stories.tsx",
+    "*.js": "${capture}.test.js, ${capture}.spec.js, ${capture}.map",
+    "*.jsx": "${capture}.test.jsx, ${capture}.spec.jsx",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, .npmrc, .yarnrc.yml, .eslintrc*, eslint.config.*, .prettierrc*, prettier.config.*, tsconfig*.json, vite.config.*, vitest.config.*, tailwind.config.*, postcss.config.*, next.config.*",
+    ".env": ".env.*"
+  },
+  "breadcrumbs.enabled": true,
+  "workbench.editor.enablePreview": true,
+  "workbench.editor.tabSizing": "fit",
+
+  // ── Search ──────────────────────────────────────────────────
+  "search.exclude": {
+    "**/__pycache__": true,
+    "**/*.egg-info": true,
+    "**/.mypy_cache": true,
+    "**/.ruff_cache": true,
+    "**/node_modules": true,
+    "**/site": true,
+    "**/.venv": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/coverage": true
+  },
+  "search.smartCase": true,
+
+  // ── Diff Editor ─────────────────────────────────────────────
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.renderSideBySide": true,
+
+  // ── Git ─────────────────────────────────────────────────────
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "git.pruneOnFetch": true,
+  "git.confirmForcePush": true,
+  "git.confirmSync": true,
+  "git.fetchOnPull": true,
+  "git.blame.editorDecoration.enabled": true,
+  "git.branchSortOrder": "date",
+  "git.rebaseWhenSync": true,
+  "git.autoStash": true,
+  "git.followTagsWhenSync": true,
+  "git.mergeEditor": true,
+  "git.inputValidation": true,
+  "git.inputValidationSubjectLength": 72,
+  "git.inputValidationLength": 72,
+  "git.openDiffOnClick": true,
+
+  // ── Ruff (Python formatter/linter) ──────────────────────────
+  "ruff.fixAll": true,
+  "ruff.organizeImports": true,
+
+  // ── JSON Schema ─────────────────────────────────────────────
+  "json.schemaDownload.enable": true,
+
+  // ── Task Runner ─────────────────────────────────────────────
+  "task.autoDetect": "on",
+
+  // ── Copilot ─────────────────────────────────────────────────
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false
+  },
+  "chat.viewSessions.orientation": "stacked",
+
+  // ── Auto-Approved Terminal Commands ──────────────────────────
+  "chat.tools.terminal.autoApprove": {
+    // ── Python tooling (read-only analysis) ─────────────
+    "pytest": true,
+    "ruff": true,
+    "mypy": true,
+    "pyright": true,
+    "bandit": true,
+    "python -m pytest": true,
+    "python -m mypy": true,
+    "python -c": true,
+
+    // ── Hatch env commands (read-only) ──────────────────
+    "hatch version": true,
+    "hatch env show": true,
+    "hatch run test": true,
+    "hatch run lint": true,
+    "hatch run fmt-check": true,
+    "hatch run typecheck": true,
+    "hatch run check": true,
+    "hatch run bandit": true,
+
+    // ── Node/web tooling (read-only) ────────────────────
+    "prettier --check": true,
+    "eslint": true,
+    "tsc --noEmit": true,
+    "npx tsc --noEmit": true,
+    "vitest run": true,
+    "npm test": true,
+    "npm run lint": true,
+    "npm run type-check": true,
+    "npx next lint": true,
+    "actionlint": true,
+    "node -e": true,
+
+    // ── Git (read-only inspection) ──────────────────────
+    "/^git (status|diff\\b.*|show\\b.*|log\\b.*|branch\\b.*|tag\\b.*|remote\\b.*|rev-parse\\b.*|ls-files\\b.*|blame\\b.*|shortlog\\b.*)$/": true,
+
+    // ── File system (read-only) ─────────────────────────
+    "Get-Content": true,
+    "Get-ChildItem": true,
+    "Get-Location": true,
+    "Test-Path": true,
+    "Measure-Object": true,
+    "Select-String": true,
+
+    // ── General read-only commands ───────────────────────
+    "wc": true,
+    "head": true,
+    "tail": true,
+    "cat": true,
+    "find": true,
+    "grep": true,
+    "which": true,
+    "where.exe": true,
+    "Get-Command": true,
+    "type": true
+  },
+
+  // ── Output / Debug Console ──────────────────────────────────
+  "output.smartScroll.enabled": true,
+
+  // ── Window ──────────────────────────────────────────────────
+  "window.title": "${dirty}${activeEditorMedium}${separator}${rootName}${separator}${profileName}",
+
+  // ── Markdown Preview Enhanced ───────────────────────────────
+  "markdown-preview-enhanced.enablePreviewZenMode": true,
+  "markdown-preview-enhanced.previewTheme": "solarized-dark.css",
+  "markdown-preview-enhanced.codeBlockTheme": "solarized-dark.css",
+
+  // ── Live Preview / Live Server ──────────────────────────────
+  "livePreview.useIntegratedBrowser": true,
+  "livePreview.defaultPreviewType": "internalBrowser",
+  "liveServer.settings.donotShowInfoMsg": true,
+
+  // ── Debug Console ───────────────────────────────────────────
+  "debug.console.fontSize": 13,
+  "debug.console.fontFamily": "'Victor Mono', 'JetBrains Mono', Consolas, monospace",
+
+  // ── NPM ─────────────────────────────────────────────────────
+  // Show npm scripts in the explorer sidebar.
+  "npm.enableRunFromFolder": true,
+  "workbench.colorTheme": "SynthWave '84",
+  "markdown-preview-enhanced.revealjsTheme": "blood.css"
+}

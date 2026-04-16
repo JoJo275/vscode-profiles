@@ -1,0 +1,7 @@
+{
+  "name": "Python Dev - Game Dev",
+  "slug": "game-dev",
+  "description": "Python game development profile tailored for Pygame, Godot scripting, and prototyping.",
+  "tags": ["python", "game-dev", "pygame", "prototyping"],
+  "theme": "dracula"
+}

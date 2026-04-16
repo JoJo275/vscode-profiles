@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "yzhang.markdown-all-in-one",
+    "DavidAnson.vscode-markdownlint",
+    "ritwickdey.LiveServer",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}

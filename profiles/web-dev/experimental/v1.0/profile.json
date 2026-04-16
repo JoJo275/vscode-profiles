@@ -1,0 +1,7 @@
+{
+  "name": "Web Dev - Experimental",
+  "slug": "experimental",
+  "description": "Bleeding-edge web dev profile with AI tooling, Biome, and Vitest integration.",
+  "tags": ["web", "experimental", "ai", "bleeding-edge"],
+  "theme": "github-dark-dimmed"
+}

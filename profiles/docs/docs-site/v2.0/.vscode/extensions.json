@@ -1,0 +1,72 @@
+{
+  // ═══════════════════════════════════════════════════════════════
+  //  Docs Profile — Extension List
+  //
+  //  Install all at once (PowerShell):
+  //    (Get-Content extensions.json -Raw |
+  //      Select-String '"([a-zA-Z0-9-]+\.[a-zA-Z0-9._-]+)"' -AllMatches
+  //    ).Matches | ForEach-Object { $_.Groups[1].Value } |
+  //      ForEach-Object { code --install-extension $_ --profile "docs" }
+  // ═══════════════════════════════════════════════════════════════
+  "recommendations": [
+    // ── Theme & UI Enhancement ──────────────────────────────
+    "drcika.apc-extension", // Apc Customize UI++ — CSS injection for neon glow
+    "pkief.material-icon-theme", // Material Icon Theme — rich file/folder icons
+    "miguelsolorio.fluent-icons", // Fluent Product Icons — polished UI icons
+
+    // ── Visual Enhancements ─────────────────────────────────
+    "oderwat.indent-rainbow", // Indent Rainbow — colorized indentation
+    "sirtori.indenticator", // Indenticator — highlight active indent guide
+    "aaron-bond.better-comments", // Better Comments — TODO/FIXME/HACK highlighting
+    "naumovs.color-highlight", // Color Highlight — inline colour swatches
+    "usernamehw.errorlens", // Error Lens — inline error/warning display
+
+    // ── Markdown ────────────────────────────────────────────
+    "yzhang.markdown-all-in-one", // Markdown All in One — shortcuts, TOC, preview
+    "shd101wyy.markdown-preview-enhanced", // Markdown Preview Enhanced — advanced preview
+    "DavidAnson.vscode-markdownlint", // markdownlint — lint Markdown for consistency
+    "bierner.markdown-mermaid", // Markdown Mermaid — render diagrams in preview
+    "bierner.markdown-emoji", // Markdown Emoji — :emoji: support in preview
+    "bierner.markdown-footnotes", // Markdown Footnotes — [^1] syntax support
+    "bierner.markdown-preview-github-styles", // GitHub Markdown Preview — GFM styles
+    "kyuukab.markclick-md", // MarkClick.md — click checkboxes in editor
+    "unifiedjs.vscode-mdx", // MDX — JSX-in-Markdown support
+
+    // ── Writing & Language ──────────────────────────────────
+    "streetsidesoftware.code-spell-checker", // Code Spell Checker — catch typos
+    "valentjn.vscode-ltex", // LTeX — grammar/style checking (LanguageTool)
+
+    // ── Diagrams & Visuals ──────────────────────────────────
+    "hediet.vscode-drawio", // Draw.io Integration — visual diagrams
+    "jebbs.plantuml", // PlantUML — UML diagrams from text
+    "pomdtr.excalidraw-editor", // Excalidraw — hand-drawn style diagrams
+
+    // ── Docs Frameworks ─────────────────────────────────────
+    "lextudio.restructuredtext", // reStructuredText — Sphinx docs support
+    "executablebooks.myst-highlight", // MyST Markdown — Sphinx + Markdown syntax
+
+    // ── Preview & Data ──────────────────────────────────────
+    "tomoki1207.pdf", // vscode-pdf — PDF viewer in editor
+    "ms-vscode.live-server", // Live Preview — built-in dev server + browser
+    "redhat.vscode-yaml", // YAML — schema validation, autocomplete
+    "tamasfe.even-better-toml", // Even Better TOML — TOML syntax/validation
+    "mechatroner.rainbow-csv", // Rainbow CSV — colour-coded CSV/TSV columns
+
+    // ── Formatting ──────────────────────────────────────────
+    "esbenp.prettier-vscode", // Prettier — multi-language formatter
+
+    // ── Git ─────────────────────────────────────────────────
+    "eamodio.gitlens", // GitLens — supercharged Git history & blame
+    "mhutchie.git-graph", // Git Graph — visual branch/merge graph
+
+    // ── Copilot ─────────────────────────────────────────────
+    "github.copilot", // GitHub Copilot — AI code completion
+    "github.copilot-chat", // GitHub Copilot Chat — AI assistant
+
+    // ── Utilities ───────────────────────────────────────────
+    "gruntfuggly.todo-tree", // Todo Tree — sidebar view of all TODOs
+    "wayou.vscode-todo-highlight", // TODO Highlight — highlight TODO/FIXME in code
+    "editorconfig.editorconfig", // EditorConfig — shared editor settings
+    "mikestead.dotenv" // DotENV — .env file syntax highlighting
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Docs - Markdown Heavy",
+  "slug": "markdown-heavy",
+  "description": "Markdown-focused docs profile with linting, Mermaid diagrams, and spell checking.",
+  "tags": ["docs", "markdown", "linting", "diagrams"],
+  "theme": "github-light"
+}

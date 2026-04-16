@@ -1,0 +1,7 @@
+{
+  "name": "Web Dev - Minimal",
+  "slug": "minimal",
+  "description": "Lightweight web development profile with just Prettier and ESLint.",
+  "tags": ["web", "minimal", "lightweight"],
+  "theme": "quiet-light"
+}

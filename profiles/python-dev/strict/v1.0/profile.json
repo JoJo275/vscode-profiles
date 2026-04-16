@@ -1,0 +1,7 @@
+{
+  "name": "Python Dev - Strict",
+  "slug": "strict",
+  "description": "Strict Python profile with mypy, Pylint, Ruff, and strict type checking enabled.",
+  "tags": ["python", "strict", "type-safe", "linting"],
+  "theme": "monokai-pro"
+}

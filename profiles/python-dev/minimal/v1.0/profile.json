@@ -1,0 +1,7 @@
+{
+  "name": "Python Dev - Minimal",
+  "slug": "minimal",
+  "description": "Lightweight Python profile with core language support and Black formatting.",
+  "tags": ["python", "minimal", "lightweight"],
+  "theme": "quiet-light"
+}

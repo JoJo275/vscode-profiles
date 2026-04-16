@@ -1,0 +1,7 @@
+{
+  "name": "Docs - Docs Site",
+  "slug": "docs-site",
+  "description": "Documentation site profile with Live Server, Markdown linting, and preview tooling.",
+  "tags": ["docs", "site", "live-server", "static"],
+  "theme": "one-dark-pro"
+}

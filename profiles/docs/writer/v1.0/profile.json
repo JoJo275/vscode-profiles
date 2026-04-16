@@ -1,0 +1,7 @@
+{
+  "name": "Docs - Writer",
+  "slug": "writer",
+  "description": "Distraction-free writing profile with spell checking, word wrap, and zen mode support.",
+  "tags": ["docs", "writing", "distraction-free"],
+  "theme": "zen-writer"
+}

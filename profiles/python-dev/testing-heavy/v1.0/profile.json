@@ -1,0 +1,7 @@
+{
+  "name": "Python Dev - Testing Heavy",
+  "slug": "testing-heavy",
+  "description": "Test-driven Python profile with pytest, coverage gutters, and auto peek on failure.",
+  "tags": ["python", "testing", "pytest", "tdd"],
+  "theme": "solarized-dark"
+}
