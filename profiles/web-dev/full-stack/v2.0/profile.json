@@ -3,6 +3,14 @@
   "slug": "full-stack",
   "version": "2.0",
   "description": "Opinionated full-stack web profile with SynthWave '84 neon purple theme, 40+ extensions covering React, Tailwind, Python, Docker, SQL, Git, and AI-assisted coding.",
-  "tags": ["web", "full-stack", "neon-purple", "react", "tailwind", "python", "docker"],
+  "tags": [
+    "web",
+    "full-stack",
+    "neon-purple",
+    "react",
+    "tailwind",
+    "python",
+    "docker"
+  ],
   "theme": "synthwave-84"
 }

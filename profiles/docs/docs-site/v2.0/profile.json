@@ -3,6 +3,14 @@
   "slug": "docs-site",
   "version": "2.0",
   "description": "Writing-focused docs profile with 'Radioactive Peach' custom theme, APC glow CSS, Markdown/MDX/reStructuredText support, diagram tools, grammar checking, and Copilot.",
-  "tags": ["docs", "site", "radioactive-peach", "markdown", "mdx", "diagrams", "writing"],
+  "tags": [
+    "docs",
+    "site",
+    "radioactive-peach",
+    "markdown",
+    "mdx",
+    "diagrams",
+    "writing"
+  ],
   "theme": "radioactive-peach"
 }
