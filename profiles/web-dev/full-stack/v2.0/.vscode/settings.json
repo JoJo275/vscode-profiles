@@ -1,4 +1,11 @@
 {
+  // ╔═══════════════════════════════════════════════════════════════╗
+  //  FULL-STACK Web Dev Profile v2.0 — "Cyberpunk Neon"
+  //  Purpose: high-contrast coding setup for JS/TS + Python full-stack work.
+  //  Focus: scan-friendly UI, Copilot-heavy flow, strict formatting/linting.
+  //  Scope: profile-level editor/workbench defaults (safe to customize).
+  // ╚═══════════════════════════════════════════════════════════════╝
+
   "workbench.iconTheme": "material-icon-theme",
   "workbench.productIconTheme": "fluent-icons",
   "workbench.startupEditor": "none",
@@ -26,18 +33,33 @@
     "statusBar.foreground": "#f3e5f5",
     "statusBar.debuggingBackground": "#ff00ff",
     "statusBar.noFolderBackground": "#311b92",
-    // Title bar — dark to match the vibe
+    // Title bar — dark to match the vibe; brightened foreground so the
+    // window title / file path stays readable against the deep purple bg.
     "titleBar.activeBackground": "#120822",
-    "titleBar.activeForeground": "#ce93d8",
-    // Tabs — active tab pops with neon purple
+    "titleBar.activeForeground": "#f3e5f5",
+    "titleBar.inactiveBackground": "#0d0618",
+    "titleBar.inactiveForeground": "#c5a3ff",
+    // Breadcrumbs (file path strip under tabs) — keep readable
+    "breadcrumb.foreground": "#c5a3ff",
+    "breadcrumb.focusForeground": "#ff80ff",
+    "breadcrumb.activeSelectionForeground": "#ff00ff",
+    // Tabs — active tab pops with neon purple; inactive tabs were too
+    // faint (#7c4dff80 ≈ 50% alpha on dark bg) — bumped opacity for legibility.
     "tab.activeBackground": "#1e0a35",
     "tab.activeBorderTop": "#e040fb",
-    "tab.activeForeground": "#f3e5f5",
+    "tab.activeForeground": "#ffffff",
     "tab.inactiveBackground": "#0d0618",
-    "tab.inactiveForeground": "#7c4dff80",
+    "tab.inactiveForeground": "#b39ddbcc",
+    "tab.unfocusedActiveForeground": "#e1bee7",
+    "tab.unfocusedInactiveForeground": "#9575cdaa",
     "tab.hoverBackground": "#2a1045",
+    "tab.hoverForeground": "#ffffff",
     // Editor — subtle purple tint on the background
     "editor.background": "#0f0820",
+    "editorGutter.background": "#190b30",
+    "editorLineNumber.foreground": "#ff4dff",
+    "editorLineNumber.activeForeground": "#ff9cff",
+    "editorLineNumber.dimmedForeground": "#c77dff88",
     "editor.lineHighlightBackground": "#1a0e3020",
     "editor.selectionBackground": "#7c4dff40",
     "editor.selectionHighlightBackground": "#e040fb25",
@@ -75,7 +97,10 @@
     "gitDecoration.addedResourceForeground": "#7c4dff",
     "gitDecoration.deletedResourceForeground": "#ff80ff80",
     "gitDecoration.conflictingResourceForeground": "#ff1744",
-    "gitDecoration.ignoredResourceForeground": "#7c4dff40",
+    // Ignored files: previous #7c4dff40 (~25% alpha) blended into the
+    // sidebar bg (#160926) and made filenames unreadable. Bumped to a
+    // muted-but-legible lavender.
+    "gitDecoration.ignoredResourceForeground": "#9575cdb0",
     "gitDecoration.renamedResourceForeground": "#ce93d8",
     "gitDecoration.stageDeletedResourceForeground": "#ff80ff80",
     // Notifications
@@ -85,6 +110,26 @@
     "panel.border": "#7c4dff40",
     "panelTitle.activeBorder": "#e040fb",
     "panelTitle.activeForeground": "#e040fb",
+
+    // ── Copilot Chat ────────────────────────────────────────
+    // The pulsing "thinking" indicator around the chat input is driven
+    // by the progress bar + chat request border. Match the neon theme
+    // instead of the default VS Code blue.
+    "progressBar.background": "#e040fb",
+    "chat.requestBorder": "#7c4dff80",
+    "chat.requestBackground": "#1a0a2e",
+    "chat.slashCommandBackground": "#7c4dff30",
+    "chat.slashCommandForeground": "#ff80ff",
+    "chat.avatarBackground": "#1e0a35",
+    "chat.avatarForeground": "#e040fb",
+    // Send button (and other primary buttons in chat / dialogs)
+    "button.background": "#7c1fa8",
+    "button.foreground": "#ffffff",
+    "button.hoverBackground": "#e040fb",
+    "button.border": "#e040fb",
+    "button.secondaryBackground": "#1f0f38",
+    "button.secondaryForeground": "#df80ff",
+    "button.secondaryHoverBackground": "#2a1045"
   },
 
   // ── Font ────────────────────────────────────────────────────
@@ -130,11 +175,18 @@
   "editor.scrollbar.scrollByPage": false,
   "editor.matchBrackets": "always",
   "editor.occurrencesHighlight": "multiFile",
+  // Compact the left gutter (line numbers + decorations) to reclaim space.
+  // This is effectively the tightest layout while still showing line numbers.
+  "editor.lineNumbersMinChars": 2,
+  "editor.lineDecorationsWidth": 5,
+  "editor.glyphMargin": false,
+  "editor.folding": false,
+  "editor.foldingHighlight": false,
 
   // ── Emmet (built-in — supercharges HTML/CSS authoring) ──────
   "emmet.includeLanguages": {
     "javascript": "javascriptreact",
-    "typescript": "typescriptreact",
+    "typescript": "typescriptreact"
   },
   "emmet.triggerExpansionOnTab": true,
   "emmet.showSuggestionsAsSnippets": true,
@@ -152,13 +204,13 @@
     "**/.ruff_cache": true,
     "**/site": true,
     "**/.next": false,
-    "**/dist": false,
+    "**/dist": false
   },
   "files.associations": {
     "*.css": "css",
     "*.env.*": "dotenv",
     ".env": "dotenv",
-    "*.mdx": "mdx",
+    "*.mdx": "mdx"
   },
   "files.watcherExclude": {
     "**/__pycache__/**": true,
@@ -171,7 +223,7 @@
     "**/.git/subtree-cache/**": true,
     "**/.next/**": true,
     "**/dist/**": true,
-    "**/build/**": true,
+    "**/build/**": true
   },
 
   // ── Terminal ─────────────────────────────────────────────────
@@ -220,75 +272,75 @@
     "editor.tabSize": 4,
     "editor.codeActionsOnSave": {
       "source.fixAll": "explicit",
-      "source.organizeImports": "explicit",
-    },
+      "source.organizeImports": "explicit"
+    }
   },
 
   // JavaScript / TypeScript → Prettier + ESLint auto-fix
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit",
-    },
+      "source.fixAll.eslint": "explicit"
+    }
   },
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit",
-    },
+      "source.fixAll.eslint": "explicit"
+    }
   },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit",
-    },
+      "source.fixAll.eslint": "explicit"
+    }
   },
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit",
-    },
+      "source.fixAll.eslint": "explicit"
+    }
   },
 
   // HTML / CSS / SCSS
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[css]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[scss]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
 
   // JSON / JSONC / YAML
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[yaml]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
 
   // Markdown
   "[markdown]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": false,
-    "editor.wordWrap": "on",
+    "editor.wordWrap": "on"
   },
 
   // SQL → Prettier SQL formatter
   "[sql]": {
     "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode",
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": true
   },
 
   // TOML (pyproject.toml, Cargo.toml, etc.)
   "[toml]": {
     "editor.defaultFormatter": "tamasfe.even-better-toml",
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": true
   },
 
   // ── ESLint ──────────────────────────────────────────────────
@@ -297,7 +349,7 @@
     "javascript",
     "javascriptreact",
     "typescript",
-    "typescriptreact",
+    "typescriptreact"
   ],
 
   // ── Tailwind CSS IntelliSense ───────────────────────────────
@@ -328,7 +380,7 @@
   "markdownlint.config": {
     "MD013": false,
     "MD033": false,
-    "MD041": false,
+    "MD041": false
   },
 
   // ── Markdown Mermaid ──────────────────────────────────────────
@@ -359,7 +411,7 @@
     "rgba(255, 0, 255, 0.12)",
     "rgba(124, 77, 255, 0.12)",
     "rgba(179, 136, 255, 0.12)",
-    "rgba(234, 128, 252, 0.12)",
+    "rgba(234, 128, 252, 0.12)"
   ],
   "indentRainbow.indicatorStyle": "classic",
   "indentRainbow.colorOnWhiteSpaceOnly": true,
@@ -377,7 +429,7 @@
   "todohighlight.defaultStyle": {
     "backgroundColor": "#7c4dff30",
     "color": "#e040fb",
-    "isWholeLine": false,
+    "isWholeLine": false
   },
 
   // ── Import Cost ─────────────────────────────────────────────
@@ -401,10 +453,17 @@
     "typescript",
     "typescriptreact",
     "html",
-    "python",
-    "json",
+    "python"
   ],
+  // Restore full-width color bars for fast scanning.
+  "colorize.decoration_type": "background",
   "colorize.colorized_colors": ["HEXA", "RGB", "HSL", "BROWSERS_COLORS"],
+
+  // ── Color Highlight ─────────────────────────────────────────
+  // JSON/JSONC gets bar-style highlights with built-in dynamic contrast,
+  // which keeps text more readable than layered decorators.
+  "color-highlight.languages": ["json", "jsonc"],
+  "color-highlight.markerType": "background",
 
   // ── Rainbow CSV ────────────────────────────────────────────────
   // mechatroner.rainbow-csv — no config needed. Automatically
@@ -456,7 +515,7 @@
     "*.js": "${capture}.test.js, ${capture}.spec.js, ${capture}.map",
     "*.jsx": "${capture}.test.jsx, ${capture}.spec.jsx",
     "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, .npmrc, .yarnrc.yml, .eslintrc*, eslint.config.*, .prettierrc*, prettier.config.*, tsconfig*.json, vite.config.*, vitest.config.*, tailwind.config.*, postcss.config.*, next.config.*",
-    ".env": ".env.*",
+    ".env": ".env.*"
   },
   "breadcrumbs.enabled": true,
   "workbench.editor.enablePreview": true,
@@ -474,7 +533,7 @@
     "**/.next": true,
     "**/dist": true,
     "**/build": true,
-    "**/coverage": true,
+    "**/coverage": true
   },
   "search.smartCase": true,
 
@@ -516,7 +575,7 @@
     "plaintext": false,
     "markdown": true,
     "scminput": false,
-    "toml": true,
+    "toml": true
   },
   "chat.viewSessions.orientation": "stacked",
 
@@ -576,7 +635,7 @@
     "which": true,
     "where.exe": true,
     "Get-Command": true,
-    "type": true,
+    "type": true
   },
 
   // ── Output / Debug Console ──────────────────────────────────
@@ -604,5 +663,5 @@
   "npm.enableRunFromFolder": true,
   "workbench.colorTheme": "SynthWave '84",
   "markdown-preview-enhanced.revealjsTheme": "blood.css",
-  "github.copilot.nextEditSuggestions.eagerness": "high",
+  "github.copilot.nextEditSuggestions.eagerness": "high"
 }
