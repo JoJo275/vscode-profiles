@@ -84,7 +84,7 @@
     // Panel (terminal area, output, etc.)
     "panel.border": "#7c4dff40",
     "panelTitle.activeBorder": "#e040fb",
-    "panelTitle.activeForeground": "#e040fb"
+    "panelTitle.activeForeground": "#e040fb",
   },
 
   // ── Font ────────────────────────────────────────────────────
@@ -134,7 +134,7 @@
   // ── Emmet (built-in — supercharges HTML/CSS authoring) ──────
   "emmet.includeLanguages": {
     "javascript": "javascriptreact",
-    "typescript": "typescriptreact"
+    "typescript": "typescriptreact",
   },
   "emmet.triggerExpansionOnTab": true,
   "emmet.showSuggestionsAsSnippets": true,
@@ -152,13 +152,13 @@
     "**/.ruff_cache": true,
     "**/site": true,
     "**/.next": false,
-    "**/dist": false
+    "**/dist": false,
   },
   "files.associations": {
     "*.css": "css",
     "*.env.*": "dotenv",
     ".env": "dotenv",
-    "*.mdx": "mdx"
+    "*.mdx": "mdx",
   },
   "files.watcherExclude": {
     "**/__pycache__/**": true,
@@ -171,7 +171,7 @@
     "**/.git/subtree-cache/**": true,
     "**/.next/**": true,
     "**/dist/**": true,
-    "**/build/**": true
+    "**/build/**": true,
   },
 
   // ── Terminal ─────────────────────────────────────────────────
@@ -220,75 +220,75 @@
     "editor.tabSize": 4,
     "editor.codeActionsOnSave": {
       "source.fixAll": "explicit",
-      "source.organizeImports": "explicit"
-    }
+      "source.organizeImports": "explicit",
+    },
   },
 
   // JavaScript / TypeScript → Prettier + ESLint auto-fix
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit"
-    }
+      "source.fixAll.eslint": "explicit",
+    },
   },
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit"
-    }
+      "source.fixAll.eslint": "explicit",
+    },
   },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit"
-    }
+      "source.fixAll.eslint": "explicit",
+    },
   },
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit"
-    }
+      "source.fixAll.eslint": "explicit",
+    },
   },
 
   // HTML / CSS / SCSS
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[css]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[scss]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   // JSON / JSONC / YAML
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[yaml]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
   // Markdown
   "[markdown]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": false,
-    "editor.wordWrap": "on"
+    "editor.wordWrap": "on",
   },
 
   // SQL → Prettier SQL formatter
   "[sql]": {
     "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
 
   // TOML (pyproject.toml, Cargo.toml, etc.)
   "[toml]": {
     "editor.defaultFormatter": "tamasfe.even-better-toml",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
 
   // ── ESLint ──────────────────────────────────────────────────
@@ -297,7 +297,7 @@
     "javascript",
     "javascriptreact",
     "typescript",
-    "typescriptreact"
+    "typescriptreact",
   ],
 
   // ── Tailwind CSS IntelliSense ───────────────────────────────
@@ -328,7 +328,7 @@
   "markdownlint.config": {
     "MD013": false,
     "MD033": false,
-    "MD041": false
+    "MD041": false,
   },
 
   // ── Markdown Mermaid ──────────────────────────────────────────
@@ -359,7 +359,7 @@
     "rgba(255, 0, 255, 0.12)",
     "rgba(124, 77, 255, 0.12)",
     "rgba(179, 136, 255, 0.12)",
-    "rgba(234, 128, 252, 0.12)"
+    "rgba(234, 128, 252, 0.12)",
   ],
   "indentRainbow.indicatorStyle": "classic",
   "indentRainbow.colorOnWhiteSpaceOnly": true,
@@ -377,7 +377,7 @@
   "todohighlight.defaultStyle": {
     "backgroundColor": "#7c4dff30",
     "color": "#e040fb",
-    "isWholeLine": false
+    "isWholeLine": false,
   },
 
   // ── Import Cost ─────────────────────────────────────────────
@@ -402,7 +402,7 @@
     "typescriptreact",
     "html",
     "python",
-    "json"
+    "json",
   ],
   "colorize.colorized_colors": ["HEXA", "RGB", "HSL", "BROWSERS_COLORS"],
 
@@ -456,7 +456,7 @@
     "*.js": "${capture}.test.js, ${capture}.spec.js, ${capture}.map",
     "*.jsx": "${capture}.test.jsx, ${capture}.spec.jsx",
     "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, .npmrc, .yarnrc.yml, .eslintrc*, eslint.config.*, .prettierrc*, prettier.config.*, tsconfig*.json, vite.config.*, vitest.config.*, tailwind.config.*, postcss.config.*, next.config.*",
-    ".env": ".env.*"
+    ".env": ".env.*",
   },
   "breadcrumbs.enabled": true,
   "workbench.editor.enablePreview": true,
@@ -474,7 +474,7 @@
     "**/.next": true,
     "**/dist": true,
     "**/build": true,
-    "**/coverage": true
+    "**/coverage": true,
   },
   "search.smartCase": true,
 
@@ -515,7 +515,8 @@
     "*": true,
     "plaintext": false,
     "markdown": true,
-    "scminput": false
+    "scminput": false,
+    "toml": true,
   },
   "chat.viewSessions.orientation": "stacked",
 
@@ -575,7 +576,7 @@
     "which": true,
     "where.exe": true,
     "Get-Command": true,
-    "type": true
+    "type": true,
   },
 
   // ── Output / Debug Console ──────────────────────────────────
@@ -602,5 +603,6 @@
   // Show npm scripts in the explorer sidebar.
   "npm.enableRunFromFolder": true,
   "workbench.colorTheme": "SynthWave '84",
-  "markdown-preview-enhanced.revealjsTheme": "blood.css"
+  "markdown-preview-enhanced.revealjsTheme": "blood.css",
+  "github.copilot.nextEditSuggestions.eagerness": "high",
 }
